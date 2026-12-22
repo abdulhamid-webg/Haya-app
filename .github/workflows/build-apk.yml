@@ -3,7 +3,7 @@ name: Build Android APK
 on:
   push:
     tags:
-      - 'v*' # Triggers automatically when you create a Release tag like v1.0.0
+      - 'v*'
 
 permissions:
   contents: write
@@ -26,15 +26,17 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Install dependencies & Build Web App
+      - name: Prepare Web Folder
         run: |
-          npm install
-          npm run build
+          mkdir -p www
+          cp -r *.html *.css *.js *.json assets images img 2>/dev/null || true
+          mv *.html *.css *.js assets images img www/ 2>/dev/null || true
 
       - name: Convert to Android & Build APK
         run: |
+          npm init -y
           npm install @capacitor/core @capacitor/cli @capacitor/android
-          npx cap init "My AI App" "com.myai.app" --web-dir dist
+          npx cap init "Haya App" "com.abdulhamid.hayaapp" --web-dir www
           npx cap add android
           cd android
           chmod +x gradlew
@@ -43,4 +45,4 @@ jobs:
       - name: Attach APK to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          files: android/app/build/outputs/apk/debug/app-debug.apk
+          files: android/app/build/outputs
