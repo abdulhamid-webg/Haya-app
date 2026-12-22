@@ -1,0 +1,202 @@
+<resources>
+    <string name="app_name">Haya</string>
+    <string name="app_name_arabic">حياء</string>
+    <string name="app_tagline">Islamic Digital Discipline</string>
+    <string name="greeting_salam">السلام عليكم</string>
+    <string name="greeting_subtitle">Guard your time and attention with calm clarity.</string>
+
+    <!-- Common Actions -->
+    <string name="action_continue">Continue</string>
+    <string name="action_back">Back</string>
+    <string name="action_retry">Check Again</string>
+    <string name="action_refresh">Refresh Status</string>
+    <string name="action_done">Done</string>
+    <string name="action_open_dashboard">Enter Haya Dashboard</string>
+    <string name="action_open_shizuku">Open Shizuku</string>
+    <string name="action_download_shizuku">Visit shizuku.rikka.app</string>
+    <string name="action_request_permission">Request Shizuku Authorization</string>
+    <string name="action_open_usage_settings">Open Usage Access Settings</string>
+    <string name="action_open_dev_options">Open Developer Options</string>
+    <string name="action_reconnect">Reconnect Shizuku</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_reset_onboarding">Re-run Setup Wizard</string>
+    <string name="action_save_selection">Save Selection</string>
+
+    <!-- Onboarding Steps -->
+    <string name="onboarding_step_format">Step %1$d of %2$d</string>
+    <string name="onboarding_1_title">Welcome to Haya</string>
+    <string name="onboarding_1_subtitle">A sanctuary of digital restraint rooted in Islamic mindfulness, modesty of gaze, and intentional time stewardship.</string>
+    <string name="onboarding_2_title">Meet Shizuku</string>
+    <string name="onboarding_2_subtitle">Haya uses the open-source Shizuku bridge to coordinate future focus controls directly on your device—without Device Owner privileges or cloud access.</string>
+    <string name="onboarding_2_point_1">Strictly local: commands run through Android\'s official binder interface.</string>
+    <string name="onboarding_2_point_2">Not Device Owner: Shizuku grants scoped ADB-level privileges—never full device management.</string>
+    <string name="onboarding_2_point_3">Revocable anytime from the Shizuku app or by restarting your phone.</string>
+    <string name="onboarding_3_title">Detect Shizuku App</string>
+    <string name="onboarding_3_subtitle">Let\'s verify whether the official Shizuku Manager app is installed on this device.</string>
+    <string name="onboarding_4_title">Install Shizuku</string>
+    <string name="onboarding_4_subtitle">Shizuku Manager was not found on this device. Install it from the official website before continuing.</string>
+    <string name="onboarding_4_url">https://shizuku.rikka.app/</string>
+    <string name="onboarding_4_note">After installing Shizuku from the official site or Google Play, return to Haya and tap Check Again.</string>
+    <string name="onboarding_5_title">Start the Shizuku Service</string>
+    <string name="onboarding_5_subtitle">Shizuku must be actively running in the background so Haya can bind to it. Choose Wireless Debugging (Android 11+) or USB Debugging.</string>
+    <string name="onboarding_5_wireless_title">Wireless Debugging (Android 11+)</string>
+    <string name="onboarding_5_wireless_steps">1. Open Developer Options and enable Wireless Debugging.\n2. Open Shizuku → Pairing → Pair with pairing code.\n3. Return to Shizuku and tap Start under Start via Wireless Debugging.</string>
+    <string name="onboarding_5_usb_title">USB Debugging (Android 8.0+)</string>
+    <string name="onboarding_5_usb_steps">1. Enable USB Debugging in Developer Options.\n2. Connect your phone to a computer with ADB.\n3. Run the start command displayed inside the Shizuku app.</string>
+    <string name="onboarding_6_title">Service Status Check</string>
+    <string name="onboarding_6_subtitle">Checking live Shizuku binder availability. Haya never simulates a running service.</string>
+    <string name="onboarding_7_title">Authorize Haya</string>
+    <string name="onboarding_7_subtitle">Approve Haya\'s permission request inside the official Shizuku dialog so future focus features can operate transparently.</string>
+    <string name="onboarding_8_title">Verify Connection</string>
+    <string name="onboarding_8_subtitle">Confirming live binder communication, Shizuku service version, and authorization grant status.</string>
+    <string name="onboarding_9_title">Setup Complete</string>
+    <string name="onboarding_9_subtitle">Alhamdulillah. Haya is verified and connected to Shizuku on your device. You are ready to enter your digital discipline sanctuary.</string>
+
+    <!-- Status Labels -->
+    <string name="status_installed">Installed</string>
+    <string name="status_not_installed">Not Installed</string>
+    <string name="status_running">Running &amp; Connected</string>
+    <string name="status_stopped">Service Stopped</string>
+    <string name="status_authorized">Authorized</string>
+    <string name="status_not_authorized">Not Authorized</string>
+    <string name="status_denied">Permission Denied</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_missing">Not Granted</string>
+    <string name="status_phase_2">Phase 2</string>
+    <string name="status_phase_3">Phase 3</string>
+    <string name="status_ready">Active Foundation</string>
+
+    <!-- Reconnection Gate -->
+    <string name="reconnect_title">Shizuku Disconnected</string>
+    <string name="reconnect_subtitle">Haya detected that the Shizuku service is no longer running or authorization was revoked. After a device reboot, Shizuku must be restarted before continuing.</string>
+    <string name="reconnect_hint">Previous setup approval never assumes Shizuku is currently active. Reconnect below to verify live binder access.</string>
+    <string name="reconnect_open_settings">View Settings &amp; Status</string>
+
+    <!-- Usage Access -->
+    <string name="usage_title">Usage Access</string>
+    <string name="usage_subtitle">Optional in Phase 1 · Required for Phase 2 analytics</string>
+    <string name="usage_explanation_title">Why Haya Needs Usage Access</string>
+    <string name="usage_explanation_body">Usage Access lets Android\'s UsageStatsManager calculate how much time you spend in selected apps each day so Phase 2 can enforce mindful screen-time limits and show accurate daily summaries. Your usage data stays strictly on your device.</string>
+    <string name="usage_permission_status">Usage Access Permission</string>
+    <string name="usage_stats_ready">UsageStatsManager foundation is initialized and ready for Phase 2 screen-time reporting.</string>
+    <string name="usage_stats_waiting">Grant Usage Access in Android Settings to enable real daily screen-time calculation.</string>
+
+    <!-- Application Discovery -->
+    <string name="apps_title">Installed Apps</string>
+    <string name="apps_subtitle">Launchable applications discovered on your device</string>
+    <string name="apps_search_hint">Search app name or package…</string>
+    <string name="apps_empty_title">No matching apps</string>
+    <string name="apps_empty_body">Try clearing your search filter or refreshing the installed application list.</string>
+    <string name="apps_selected_count">%1$d selected for Phase 2 rules</string>
+    <string name="apps_filter_all">All</string>
+    <string name="apps_filter_user">User</string>
+    <string name="apps_filter_system">System</string>
+    <string name="apps_filter_selected">Selected</string>
+    <string name="apps_status_user">User App</string>
+    <string name="apps_status_system">System App</string>
+    <string name="apps_saved_toast">Saved %1$d selected app(s) locally</string>
+
+    <!-- Dashboard -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_quran">Qur\'an</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+    <string name="creator_attribution">Created by Abdul Hamid — created to focus</string>
+    <string name="card_screen_time_title">Daily Screen Time</string>
+    <string name="card_screen_time_unavailable">Usage Access not granted yet. Tap to configure.</string>
+    <string name="card_screen_time_phase2">Full hourly charts and trends arrive in Phase 2.</string>
+    <string name="card_focus_title">Focus Mode</string>
+    <string name="card_focus_desc">Deep work &amp; prayer-window stillness controls will be activated in Phase 2.</string>
+    <string name="card_limits_title">App Limits</string>
+    <string name="card_limits_desc">%1$d app(s) selected in foundation list. Automated timers &amp; enforcement arrive in Phase 2.</string>
+    <string name="card_discipline_title">Daily Discipline</string>
+    <string name="card_discipline_desc">Streaks, gentle accountability, and spiritual goals are scheduled for Phase 3.</string>
+    <string name="card_reminder_title">Islamic Reminder</string>
+    <string name="card_reminder_arabic">إِنَّ فِي ذَٰلِكَ لَذِكْرَىٰ لِمَن كَانَ لَهُ قَلْبٌ أَوْ أَلْقَى السَّمْعَ وَهُوَ شَهِيدٌ</string>
+    <string name="card_reminder_text">\"Take advantage of five before five: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before your preoccupation, and your life before your death.\"</string>
+    <string name="card_reminder_source">Shu\'ab al-Iman · Reminder for mindful stewardship of time</string>
+    <string name="dashboard_shizuku_pill">Shizuku Connected</string>
+    <string name="dashboard_apps_count_label">Discovered Apps</string>
+    <string name="dashboard_selected_count_label">Tracked Selection</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">System status, permissions, and preferences</string>
+    <string name="settings_section_system">System &amp; Permissions</string>
+    <string name="settings_section_appearance">Appearance &amp; App</string>
+    <string name="settings_section_info">Legal &amp; Identity</string>
+    <string name="settings_shizuku_title">Shizuku Status</string>
+    <string name="settings_usage_title">Usage Access Status</string>
+    <string name="settings_permissions_title">Permissions Overview</string>
+    <string name="settings_app_info_title">Application Information</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_privacy_title">Privacy</string>
+    <string name="settings_about_title">About Haya</string>
+
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Warm Alabaster (Light)</string>
+    <string name="theme_dark">Obsidian Emerald (Dark)</string>
+
+    <string name="privacy_headline">Local-First Privacy Promise</string>
+    <string name="privacy_body">Haya operates local-first on your device.\n\n• No analytics, ads, trackers, or cloud account required.\n• App discovery uses targeted Android package visibility queries for launchable apps and Shizuku only.\n• Your limits, schedules, bookmarks, Dhikr logs, and preferences stay locally in Room and DataStore.\n• Usage Access reads device-local screen time only when explicitly granted by you.\n• Foreground location is optional and used strictly on-device for offline Salah time calculation (manual city/coordinates are always supported).\n• Internet access is used only when you choose to download verified Qur\'an text from AlQuran Cloud API for offline reading.\n• Backup &amp; Restore exports/imports a portable JSON file via the zero-permission Android Storage Access Framework.</string>
+    <string name="about_body">Haya (حياء) is an Islamic digital discipline and productivity application designed to guard your time, attention, and calm focus.\n\nCreated by Abdul Hamid — created to focus.\n\nPhase 1: Project foundation, emerald-and-gold Material 3 interface, Shizuku API integration, Usage Access setup, app discovery, Room &amp; DataStore persistence.\n\nPhase 2: Device Owner management, anti-uninstall protection, app suspension, daily app time limits, Focus Mode, Strict Focus Mode, scheduled restrictions, and reboot recovery.\n\nPhase 3: Islamic Home Dashboard, offline Salah times &amp; prayer-based focus automation, verified Qur\'an reader with offline caching &amp; daily goals, authentic Hadith library, Dhikr counter, daily reminders, advanced statistics, optional Discipline Score, Digital Detox, 6-hour Device Owner removal cooldown, and portable Backup &amp; Restore.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_haya_emblem">Haya geometric emblem</string>
+    <string name="cd_onboarding_art">Serene Islamic courtyard archway symbolizing calm digital discipline</string>
+    <string name="cd_shizuku_bridge">Geometric shield diagram illustrating trusted local Shizuku connection</string>
+    <string name="cd_hero_background">Deep emerald background with fine golden Islamic latticework</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_refresh_status">Refresh live status</string>
+    <string name="cd_app_icon">%1$s app icon</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_open_item">Open %1$s</string>
+
+    <!-- Phase 2: Device Admin & Device Owner -->
+    <string name="device_admin_label">Haya Device Administrator</string>
+    <string name="device_admin_description">Enables optional Device Owner application suspension and self-uninstall protection for digital discipline. Never disables factory reset or emergency recovery.</string>
+    <string name="do_screen_title">Device Owner Management</string>
+    <string name="do_screen_subtitle">Android Enterprise policy capabilities</string>
+    <string name="do_status_active">Device Owner Active</string>
+    <string name="do_status_not_configured">Device Owner Not Configured</string>
+    <string name="do_status_unavailable">Device Owner Unavailable</string>
+    <string name="do_shizuku_disclaimer">Shizuku does NOT automatically grant Device Owner privileges. Full Device Owner provisioning normally requires a factory-reset or otherwise eligible unprovisioned device.</string>
+    <string name="do_release_warning">Releasing Device Owner removes Haya\'s ability to suspend apps and block its own uninstallation. Uninstall protection will be disabled first so you are never trapped.</string>
+
+    <!-- Phase 2: Self-Protection -->
+    <string name="sp_screen_title">Haya Self-Protection</string>
+    <string name="sp_screen_subtitle">Anti-uninstall policy via DevicePolicyManager</string>
+    <string name="sp_status_protected">Protected</string>
+    <string name="sp_status_not_protected">Not Protected</string>
+    <string name="sp_status_do_required">Device Owner Required</string>
+    <string name="sp_warning_body">Enabling uninstall protection blocks ordinary user-initiated uninstallation through Android Settings where supported.\n\n• Factory reset and emergency recovery remain available.\n• App updates and legitimate maintenance are allowed.\n• You can disable protection anytime inside Haya when authorized, or via the owner release procedure.</string>
+
+    <!-- Phase 2: App Manager & Limits -->
+    <string name="am_screen_title">Application Manager</string>
+    <string name="am_screen_subtitle">Real Device Owner suspension control</string>
+    <string name="limits_screen_title">App Time Limits</string>
+    <string name="limits_screen_subtitle">Daily UsageStatsManager limits &amp; midnight reset</string>
+
+    <!-- Phase 2: Focus & Strict Mode -->
+    <string name="focus_screen_title">Focus Mode</string>
+    <string name="focus_screen_subtitle">Persistent timed distraction control</string>
+    <string name="strict_screen_title">Strict Focus Mode</string>
+    <string name="strict_screen_subtitle">Committed sessions without casual cancellation</string>
+    <string name="strict_recovery_note">Emergency Recovery: Emergency calling, Settings, telecom, launcher, and factory reset are never blocked. In a genuine emergency, reboot into Safe Mode or follow the documented owner administration release procedure.</string>
+
+    <!-- Phase 2: Schedules & History -->
+    <string name="schedules_screen_title">Scheduled Restrictions</string>
+    <string name="schedules_screen_subtitle">Automated daily, weekday &amp; overnight windows</string>
+    <string name="history_screen_title">Restriction History</string>
+    <string name="history_screen_subtitle">Auditable enforcement &amp; recovery log</string>
+
+    <!-- Phase 2: Intervention -->
+    <string name="intervention_arabic">إِنَّ الْوَقْتَ أَمَانَةٌ</string>
+    <string name="intervention_title">Your time is a trust.</string>
+    <string name="intervention_message">You chose to protect your time. Return to what matters.</string>
+    <string name="intervention_system_note">Note: When Device Owner suspension is active, Android may display its own system suspension dialog when opening a blocked app. An in-app screen cannot replace Android\'s system dialog in every situation.</string>
+</resources>

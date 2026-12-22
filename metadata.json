@@ -1,0 +1,6 @@
+{
+  "name": "Haya",
+  "description": "An Islamic digital discipline and productivity app with Shizuku integration, Usage Access monitoring, installed app discovery, and serene emerald-and-gold design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
